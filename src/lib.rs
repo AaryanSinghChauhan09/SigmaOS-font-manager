@@ -33,7 +33,11 @@ pub struct FontConfig {
 }
 
 impl FontConfig {
-    pub fn new() -> Self { Self { fonts: BTreeMap::new() } }
+    pub fn new() -> Self {
+        Self {
+            fonts: BTreeMap::new(),
+        }
+    }
 
     pub fn add_font(&mut self, font: Font) -> Result<(), FontError> {
         if font.name.is_empty() || font.path.is_empty() {
@@ -43,11 +47,17 @@ impl FontConfig {
         Ok(())
     }
 
-    pub fn list_fonts(&self) -> Vec<&Font> { self.fonts.values().collect() }
+    pub fn list_fonts(&self) -> Vec<&Font> {
+        self.fonts.values().collect()
+    }
 
-    pub fn to_json(&self) -> Result<String, serde_json::Error> { serde_json::to_string_pretty(self) }
+    pub fn to_json(&self) -> Result<String, serde_json::Error> {
+        serde_json::to_string_pretty(self)
+    }
 
-    pub fn from_json(s: &str) -> Result<Self, serde_json::Error> { serde_json::from_str(s) }
+    pub fn from_json(s: &str) -> Result<Self, serde_json::Error> {
+        serde_json::from_str(s)
+    }
 }
 
 #[cfg(test)]
@@ -56,7 +66,12 @@ mod tests {
     #[test]
     fn test_add_font() {
         let mut cfg = FontConfig::new();
-        cfg.add_font(Font { id: "1".to_string(), name: "DejaVu".to_string(), path: "/usr/share/fonts".to_string() }).unwrap();
+        cfg.add_font(Font {
+            id: "1".to_string(),
+            name: "DejaVu".to_string(),
+            path: "/usr/share/fonts".to_string(),
+        })
+        .unwrap();
         assert_eq!(cfg.list_fonts().len(), 1);
     }
 }
