@@ -1,6 +1,6 @@
 ---
 name: sigmaos-font-manager-maintenance
-description: Maintain SigmaOS-font-manager (sigmaos): Font manager for SigmaOS.
+description: "Maintain SigmaOS-font-manager (sigmaos): Font manager for SigmaOS."
 ---
 
 # SigmaOS-font-manager Maintenance & Parity Skill
