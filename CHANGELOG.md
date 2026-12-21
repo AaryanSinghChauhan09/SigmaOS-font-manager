@@ -1,12 +1,16 @@
 # Changelog
 
-All notable changes to `SigmaOS-font-manager` are documented in this file.
-
-The format is based on Keep a Changelog, and this project adheres to
-Semantic Versioning for its component contract.
-
-## [Unreleased]
+## Unreleased
 
 ### Added
 
-- Initial SigmaOS component implementation: Font manager for SigmaOS.
+- Add CONTRIBUTING.md (2026-12-02, `dc3c056`)
+- initial font manager (2026-11-30, `a62c2ff`)
+
+### Fixed
+
+- repair main.rs syntax error; add Default, accessors, validation (2026-12-07, `bc2beb0`)
+
+### Changed
+
+- tools-sigmaos.sh: replace stub with working interconnect tool (2026-12-08, `16b67f1`)
