@@ -1,6 +1,6 @@
 # SigmaOS-font-manager Component Wiki
 
-Font manager for SigmaOS.
+Font manager for SigmaOS
 
 ## Overview
 
