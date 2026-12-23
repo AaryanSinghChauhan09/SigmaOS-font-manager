@@ -32,4 +32,4 @@ sigmaos-font-manager --help
 ## See Also
 
 - [SigmaOS-fonts](https://github.com/AaryanSinghChauhan09/SigmaOS-fonts)
-- [SigmaOS-fontconfig](https://github.com/AaryanSinghChauhan09/SigmaOS-fontconfig)
+- [SigmaOS-fonts](https://github.com/AaryanSinghChauhan09/SigmaOS-fonts)
